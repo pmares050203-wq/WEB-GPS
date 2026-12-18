@@ -2,9 +2,9 @@
 
 Sitio web bilingüe (español / inglés) del grupo de investigación **GPS** (planificación y scheduling) del Departamento de Sistemas Informáticos y Computación (DSIC) de la Universitat Politècnica de València.
 
-Lo desarrollé durante mis prácticas en el DSIC (febrero–julio de 2026), junto con el generador de instancias del Job Shop Scheduling Problem de mi TFG.
+Es mi **Trabajo Fin de Grado** en Ingeniería Informática (Universitat de València, nota: 8,5), desarrollado durante mis prácticas en el DSIC (febrero–julio de 2026). Incluye el generador de instancias del Job Shop Scheduling Problem.
 
-🔗 **Demo del generador JSP:** https://gps.webs.upv.es/tfg/
+🔗 **Demo:** https://gps.webs.upv.es/tfg/
 
 ---
 
